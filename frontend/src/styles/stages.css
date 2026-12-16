@@ -1,0 +1,225 @@
+.page-wrap {
+  padding-block: 28px 64px;
+  padding-inline: clamp(24px, 4.5vw, 72px);
+}
+
+.page-heading {
+  margin-bottom: 22px;
+}
+
+.page-heading:not(.hero-heading) {
+  padding: 4px 0 6px 18px;
+  border-left: 2px solid var(--accent-gold);
+}
+
+.page-heading h1 {
+  margin: 0;
+  font-size: clamp(26px, 4vw, 36px);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+.page-heading p {
+  max-width: 680px;
+  margin: 9px 0 0;
+  color: var(--text-secondary);
+}
+
+.card,
+.stage-card,
+.stat-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(110deg, var(--bg-surface), var(--bg-paper));
+}
+
+.stage-card {
+  overflow: hidden;
+  border-top: 2px solid var(--accent-primary);
+  box-shadow: 0 14px 32px color-mix(in srgb, var(--text-primary) 5%, transparent);
+}
+
+.stage-card-header {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px;
+  border-bottom: 1px solid var(--border-subtle);
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--accent-gold) 7%, transparent) 1px, transparent 1px) right / 28px 100%,
+    linear-gradient(110deg, var(--bg-surface), var(--bg-paper));
+}
+
+.stage-card-header h2,
+.card h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.stage-card-header p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.stage-card-body {
+  padding: 22px;
+}
+
+.state-panel {
+  display: grid;
+  justify-items: start;
+  gap: 9px;
+  padding: 20px 0;
+  color: var(--text-secondary);
+}
+
+.state-panel h3 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 15px;
+}
+
+.state-panel p {
+  margin: 0;
+}
+
+.error-panel {
+  color: var(--status-error);
+}
+
+.stage-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.stage-nav .button:last-child {
+  margin-left: auto;
+}
+
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pipeline-result-summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--accent-primary);
+}
+
+.pipeline-result-summary p {
+  margin: 4px 0;
+  color: var(--text-primary);
+  line-height: 1.9;
+}
+
+.pipeline-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.pipeline-stage-summary {
+  min-width: 0;
+  padding: 18px;
+}
+
+.pipeline-stage-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.pipeline-stage-heading .eyebrow {
+  margin-bottom: 4px;
+}
+
+.pipeline-stage-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.pipeline-stage-heading a {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  color: var(--accent-primary);
+}
+
+.pipeline-stage-content {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.pipeline-stage-content > .field-note,
+.pipeline-stage-content p {
+  margin: 0;
+}
+
+.pipeline-output-row {
+  display: grid;
+  gap: 4px;
+}
+
+.pipeline-output-row > .myanmar {
+  line-height: 1.9;
+}
+
+.pipeline-state {
+  margin-block: 20px;
+}
+
+.pipeline-state h2 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 18px;
+}
+
+.stat-card {
+  position: relative;
+  overflow: hidden;
+  padding: 16px;
+  background: linear-gradient(138deg, var(--bg-surface), var(--bg-paper));
+}
+
+.stat-card::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent-lacquer), var(--accent-gold));
+  content: '';
+}
+
+.stat-value {
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 12px;
+}

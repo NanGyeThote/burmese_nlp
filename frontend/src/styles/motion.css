@@ -1,0 +1,66 @@
+.route-transition {
+  animation: route-enter var(--motion-standard) var(--motion-easing) both;
+}
+
+.token-chip,
+.pipeline-output-row,
+.entity-card,
+.pipeline-stage-summary,
+.stage-directory-card {
+  animation: content-reveal var(--motion-standard) var(--motion-easing) backwards;
+}
+
+.token-chip {
+  transition:
+    border-color var(--motion-fast) var(--motion-easing),
+    transform var(--motion-fast) var(--motion-easing);
+}
+
+.token-chip:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-gold);
+}
+
+tbody tr {
+  animation: content-reveal var(--motion-standard) var(--motion-easing) backwards;
+}
+
+tbody tr:nth-child(2) { animation-delay: calc(var(--motion-stagger) * 1); }
+tbody tr:nth-child(3) { animation-delay: calc(var(--motion-stagger) * 2); }
+tbody tr:nth-child(4) { animation-delay: calc(var(--motion-stagger) * 3); }
+tbody tr:nth-child(5) { animation-delay: calc(var(--motion-stagger) * 4); }
+tbody tr:nth-child(6) { animation-delay: calc(var(--motion-stagger) * 5); }
+tbody tr:nth-child(7) { animation-delay: calc(var(--motion-stagger) * 6); }
+tbody tr:nth-child(n + 8) { animation-delay: calc(var(--motion-stagger) * 7); }
+
+@keyframes route-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes content-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

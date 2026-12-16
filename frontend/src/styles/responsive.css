@@ -1,0 +1,172 @@
+@media (max-width: 760px) {
+  .topbar,
+  .page-wrap {
+    padding-inline: 24px;
+  }
+
+  .sentence-panel {
+    padding-inline: 24px;
+  }
+
+  .topbar {
+    min-height: 64px;
+  }
+
+  .brand > span:last-child {
+    max-width: 180px;
+    font-size: 13px;
+  }
+
+  .brand-copy small {
+    font-size: 10px;
+  }
+
+  .sentence-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .sentence-controls {
+    justify-content: space-between;
+  }
+
+  .sentence-select {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .stage-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .foundations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pipeline-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foundation-card + .foundation-card {
+    border-top: 1px solid var(--border-subtle);
+    border-left: 0;
+  }
+
+  .landing-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .hero-heading {
+    grid-template-columns: minmax(0, 1fr) 145px;
+    min-height: 300px;
+    padding: 24px;
+  }
+
+  .hero-art {
+    width: 132px;
+    height: 132px;
+  }
+
+  .hero-motif {
+    width: 108px;
+    height: 108px;
+  }
+}
+
+@media (max-width: 520px) {
+  .topbar-actions .control {
+    width: 40px;
+    overflow: hidden;
+    padding-inline: 8px;
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-mark .myanmar-motif {
+    width: 35px;
+    height: 35px;
+  }
+
+  .brand-copy strong {
+    font-size: 12px;
+  }
+
+  .hero-heading {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding: 22px 18px;
+  }
+
+  .topbar,
+  .page-wrap {
+    padding-inline: 16px;
+  }
+
+  .sentence-panel {
+    padding: 16px;
+  }
+
+  .hero-heading .eyebrow {
+    flex-wrap: wrap;
+    font-size: 10px;
+  }
+
+  .hero-heading h1 {
+    max-width: 420px;
+    font-size: 34px;
+  }
+
+  .hero-title-burmese {
+    font-size: 30px;
+  }
+
+  .hero-title-english {
+    font-size: 28px;
+  }
+
+  .hero-art {
+    position: absolute;
+    right: -48px;
+    bottom: -60px;
+    width: 170px;
+    height: 170px;
+    opacity: 0.35;
+  }
+
+  .hero-art-label {
+    display: none;
+  }
+
+  .data-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stage-directory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foundations-section,
+  .analysis-snapshot {
+    padding: 18px;
+  }
+
+  .snapshot-heading,
+  .snapshot-footer,
+  .quick-start-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .stage-card-header,
+  .stage-card-body {
+    padding: 16px;
+  }
+
+  .sentence-controls {
+    flex-wrap: wrap;
+  }
+}

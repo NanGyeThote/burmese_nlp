@@ -1,0 +1,93 @@
+:root,
+[data-theme='light'] {
+  --bg-canvas: var(--sand-100);
+  --bg-surface: var(--sand-50);
+  --bg-elevated: #fffefa;
+  --bg-paper: #f8f4eb;
+  --text-primary: var(--ink-900);
+  --text-secondary: var(--ink-700);
+  --text-muted: var(--ink-500);
+  --border-subtle: var(--sand-200);
+  --accent-primary: var(--jade-700);
+  --accent-lacquer: var(--lacquer-700);
+  --accent-gold: var(--gold-700);
+  --accent-indigo: var(--indigo-700);
+  --border-decorative: var(--sand-300);
+  --status-warning: var(--amber-700);
+  --status-warning-bg: var(--amber-100);
+  --status-error: var(--red-700);
+  --status-error-bg: var(--red-100);
+  --nlp-syllable: var(--blue-100);
+  --nlp-word: var(--jade-100);
+  --nlp-stem: var(--jade-100);
+  --nlp-affix: var(--amber-100);
+  --nlp-pos-noun: var(--blue-100);
+  --nlp-pos-verb: var(--rose-100);
+  --nlp-pos-modifier: var(--violet-100);
+  --nlp-stopword: var(--amber-100);
+  --nlp-entity: var(--violet-100);
+  --font-myanmar: 'Padauk', 'Noto Sans Myanmar', 'Myanmar Text', sans-serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: var(--sand-50);
+  --bg-surface: var(--sand-100);
+  --bg-elevated: #29312d;
+  --bg-paper: #202824;
+  --text-primary: var(--ink-900);
+  --text-secondary: var(--ink-700);
+  --text-muted: var(--ink-500);
+  --border-subtle: var(--sand-200);
+  --accent-primary: var(--jade-700);
+  --accent-lacquer: var(--lacquer-700);
+  --accent-gold: var(--gold-700);
+  --accent-indigo: var(--indigo-700);
+  --border-decorative: var(--sand-300);
+  --status-warning: var(--amber-700);
+  --status-warning-bg: var(--amber-100);
+  --status-error: var(--red-700);
+  --status-error-bg: var(--red-100);
+  --nlp-syllable: var(--blue-100);
+  --nlp-word: var(--jade-100);
+  --nlp-stem: var(--jade-100);
+  --nlp-affix: var(--amber-100);
+  --nlp-pos-noun: var(--blue-100);
+  --nlp-pos-verb: var(--rose-100);
+  --nlp-pos-modifier: var(--violet-100);
+  --nlp-stopword: var(--amber-100);
+  --nlp-entity: var(--violet-100);
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-theme='system'] {
+    color-scheme: dark;
+    --bg-canvas: var(--sand-50);
+    --bg-surface: var(--sand-100);
+    --bg-elevated: #29312d;
+    --bg-paper: #202824;
+    --text-primary: var(--ink-900);
+    --text-secondary: var(--ink-700);
+    --text-muted: var(--ink-500);
+    --border-subtle: var(--sand-200);
+    --accent-primary: var(--jade-700);
+    --accent-lacquer: var(--lacquer-700);
+    --accent-gold: var(--gold-700);
+    --accent-indigo: var(--indigo-700);
+    --border-decorative: var(--sand-300);
+    --status-warning: var(--amber-700);
+    --status-warning-bg: var(--amber-100);
+    --status-error: var(--red-700);
+    --status-error-bg: var(--red-100);
+    --nlp-syllable: var(--blue-100);
+    --nlp-word: var(--jade-100);
+    --nlp-stem: var(--jade-100);
+    --nlp-affix: var(--amber-100);
+    --nlp-pos-noun: var(--blue-100);
+    --nlp-pos-verb: var(--rose-100);
+    --nlp-pos-modifier: var(--violet-100);
+    --nlp-stopword: var(--amber-100);
+    --nlp-entity: var(--violet-100);
+  }
+}

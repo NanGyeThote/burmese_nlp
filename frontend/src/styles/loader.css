@@ -1,0 +1,182 @@
+/* Loading feedback: .btn-stage-loading active states, progress sweeps,
+   and skeleton blocks for stage status panels. Semantic tokens only. */
+
+.route-transition {
+  position: relative;
+}
+
+/* ---------- Clicked-control loading state (.btn-stage-loading) ---------- */
+
+.btn-stage-loading {
+  position: relative;
+  overflow: hidden;
+  border-color: var(--accent-primary);
+}
+
+.button.btn-stage-loading {
+  background: color-mix(in srgb, var(--accent-primary) 12%, var(--bg-surface));
+  color: var(--accent-primary);
+  animation: loading-pulse var(--motion-sweep) var(--motion-easing) infinite;
+}
+
+.step-link.btn-stage-loading,
+.stage-directory-card.btn-stage-loading {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.step-link.btn-stage-loading::after {
+  animation: step-link-sweep var(--motion-sweep) var(--motion-easing) infinite;
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.stage-directory-card.btn-stage-loading {
+  transform: translateY(-3px);
+  border-color: var(--accent-gold);
+}
+
+.loading-sweep {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--accent-primary) 16%, transparent);
+  pointer-events: none;
+}
+
+.loading-sweep::after {
+  position: absolute;
+  inset: 0;
+  background: var(--accent-primary);
+  content: '';
+  animation: sweep-slide var(--motion-sweep) var(--motion-easing) infinite;
+}
+
+.spinner-sm {
+  width: 14px;
+  height: 14px;
+  border-width: 2px;
+}
+
+@keyframes sweep-slide {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes step-link-sweep {
+  0%, 100% { transform: scaleX(0.15); }
+  50% { transform: scaleX(1); }
+}
+
+@keyframes loading-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-primary) 26%, transparent); }
+  50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent-primary) 0%, transparent); }
+}
+
+/* ---------- Skeleton blocks (stage status panels) ---------- */
+
+.stage-loader-blocks {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+  text-align: left;
+}
+
+.stage-loader-blocks.is-compact {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.loader-chips,
+.loader-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.loader-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.loader-lines,
+.loader-rows,
+.loader-table {
+  display: grid;
+  gap: 10px;
+}
+
+.loader-table .loader-table-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 10px;
+}
+
+.loader-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.skeleton {
+  display: block;
+  flex: 0 0 auto;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    100deg,
+    var(--bg-elevated) 30%,
+    color-mix(in srgb, var(--accent-gold) 16%, var(--bg-elevated)) 50%,
+    var(--bg-elevated) 70%
+  );
+  background-size: 220% 100%;
+  animation: skeleton-shimmer var(--motion-loader-cycle) linear infinite;
+}
+
+.skeleton-chip {
+  width: 58px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton-line {
+  width: 100%;
+  height: 13px;
+}
+
+.loader-lines .skeleton:nth-child(even) {
+  width: 78%;
+}
+
+.skeleton-word {
+  width: 84px;
+  height: 30px;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton-affix {
+  flex: 1;
+  height: 30px;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton-cell {
+  height: 30px;
+}
+
+.skeleton-card {
+  height: 92px;
+  border-radius: var(--radius-md);
+}
+
+.stage-loader-blocks.is-compact .skeleton-card {
+  height: 64px;
+}
+
+@keyframes skeleton-shimmer {
+  from { background-position: 120% 0; }
+  to { background-position: -120% 0; }
+}
